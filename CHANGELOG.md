@@ -1,0 +1,6 @@
+# Changelog
+
+## v0.1 — 7 Dec 2026
+- First version of the one-page site: hero, the 10 zones, safety rule, use & care, in the box, about us, footer.
+- Uses the ZoneCloth logo, icon and the 10 zone artworks (v14.0). Wording from the approved Band and Listing Copy v1.7.
+- "Coming soon to Amazon" until the listing is live.
