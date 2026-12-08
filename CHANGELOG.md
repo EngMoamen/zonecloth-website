@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.3 — 8 Dec 2026
+- Footer: added Instagram and Pinterest links (both @zonecloth_official).
+
 ## v0.1.2 — 8 Dec 2026
 - Added the Pinterest site-verification tag (`p:domain_verify`) to `index.html` so Pinterest can claim zonecloth.com. Don't remove it.
 

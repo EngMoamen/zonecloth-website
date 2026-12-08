@@ -122,6 +122,10 @@ p { margin: 0 0 1em; }
 .foot__in { text-align: center; }
 .foot__logo { height: 30px; width: auto; margin: 0 auto 14px; }
 .foot p { margin: 0 0 .4em; opacity: .85; }
+.foot .social { margin: 14px 0 16px; font-weight: 600; }
+.foot .social a { text-decoration: none; padding: 6px 4px; }
+.foot .social a:hover { text-decoration: underline; }
+.foot .social span { margin: 0 8px; opacity: .5; }
 .foot .small { color: #fff; opacity: .6; }
 
 /* Responsive */

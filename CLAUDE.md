@@ -31,6 +31,12 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 - Never put private business details on the site: costs, prices paid, supplier names, Alibaba, order numbers, addresses of people.
 - No photos copied from suppliers or other brands. Use only ZoneCloth's own artwork and photos.
 
+## Social media
+- Same handle everywhere: **zonecloth_official** (Pinterest doesn't allow dots). Use it for any new platform.
+- Instagram: https://www.instagram.com/zonecloth_official/ (business account, category Household supplies)
+- Pinterest: https://www.pinterest.com/zonecloth_official/ (zonecloth.com claimed via the `p:domain_verify` meta tag in `index.html`)
+- Never show personal phone, email or address on any profile.
+
 ## Brand look
 - Fonts: Outfit (Google Fonts). Colors in `assets/css/style.css` `:root`: ink #2A2420, cream #FAF6EF, kraft #D8BC93, brand blue #2C4C63.
 - Logo: `assets/img/logo.svg` (dark) and `logo-white.svg`. Icon: `favicon.svg`.
