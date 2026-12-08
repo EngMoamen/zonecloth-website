@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.2 — 8 Dec 2026
+- Added the Pinterest site-verification tag (`p:domain_verify`) to `index.html` so Pinterest can claim zonecloth.com. Don't remove it.
+
 ## v0.1.1 — 7 Dec 2026
 - Live on GitHub Pages at https://zonecloth.com (custom domain, DNS at GoDaddy, `CNAME` file in the repo root — don't delete it).
 
