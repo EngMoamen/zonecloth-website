@@ -40,7 +40,7 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 ## How the site is built
 - Plain static site: `index.html` + `assets/css/style.css`. No build step, no framework, no tracking, no forms.
 - Hosted free on **GitHub Pages** from the `main` branch. A push to `main` updates the live site in about a minute.
-- Domain ZoneCloth.com is registered at GoDaddy (DNS points to GitHub Pages).
+- Live at **https://zonecloth.com**. Domain registered at GoDaddy: four A records for @ (185.199.108–111.153) and www CNAME to engmoamen.github.io. The `CNAME` file in the repo root holds the domain — never delete it.
 
 ## Working with Moamen
 - Explain changes in short, plain English. Ask one question at a time.
