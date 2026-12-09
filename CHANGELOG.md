@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.4 — 9 Dec 2026
+- New logo (approved "A+"): the hanging loop on the "o" now sits on the left, 1.4x bigger, with the Z nudged left so they don't touch. Updated `logo.svg`, `logo-white.svg`, `favicon.svg` and the logo on all 10 zone cards. Header and footer logo heights raised slightly so the letters stay the same size.
+
 ## v0.1.3 — 8 Dec 2026
 - Footer: added Instagram and Pinterest links (both @zonecloth_official).
 

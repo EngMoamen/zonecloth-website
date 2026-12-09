@@ -39,7 +39,7 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 
 ## Brand look
 - Fonts: Outfit (Google Fonts). Colors in `assets/css/style.css` `:root`: ink #2A2420, cream #FAF6EF, kraft #D8BC93, brand blue #2C4C63.
-- Logo: `assets/img/logo.svg` (dark) and `logo-white.svg`. Icon: `favicon.svg`.
+- Logo: `assets/img/logo.svg` (dark) and `logo-white.svg`. Icon: `favicon.svg`. Approved 9 Dec 2026 ("A+"): the loop on the "o" sits on the LEFT, never the right.
 - Zone cards: `assets/img/zones/01-dish.svg` … `10-sink.svg` (from artwork v14.0, white border cropped).
 - Mobile first: always check the page at phone width (390 px) with no sideways scroll.
 
