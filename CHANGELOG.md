@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.5 — 9 Dec 2026
+- Added `?v=2` to every image, icon and stylesheet link in `index.html`, so browsers fetch the new logo instead of showing an old cached copy. When an image or the CSS changes, raise the number (v=3, v=4...).
+
 ## v0.1.4 — 9 Dec 2026
 - New logo (approved "A+"): the hanging loop on the "o" now sits on the left, 1.4x bigger, with the Z nudged left so they don't touch. Updated `logo.svg`, `logo-white.svg`, `favicon.svg` and the logo on all 10 zone cards. Header and footer logo heights raised slightly so the letters stay the same size.
 

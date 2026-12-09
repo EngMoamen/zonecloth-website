@@ -44,6 +44,7 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 - Mobile first: always check the page at phone width (390 px) with no sideways scroll.
 
 ## How the site is built
+- Asset links in `index.html` carry a version (`?v=2`). When you change an image, icon or the CSS, raise that number everywhere so visitors don't see a cached old copy.
 - Plain static site: `index.html` + `assets/css/style.css`. No build step, no framework, no tracking, no forms.
 - Hosted free on **GitHub Pages** from the `main` branch. A push to `main` updates the live site in about a minute.
 - Live at **https://zonecloth.com**. Domain registered at GoDaddy: four A records for @ (185.199.108–111.153) and www CNAME to engmoamen.github.io. The `CNAME` file in the repo root holds the domain — never delete it.
