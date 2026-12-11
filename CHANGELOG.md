@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.7 — 10 Dec 2026
+- Care text: washing machine on warm (not hot), after the Sample 2 wash test showed hot washing adds fuzz. Dishwasher wording unchanged.
+
 ## v0.1.6 — 10 Dec 2026
 - No more loose cords: every cloth now has a sewn-on hanging loop. Updated the hero line, the care step ("hang it by its loop"), the In the box list and the box picture text.
 - Zone cards and the colour stripe now use artwork v14.4 colours (Dish brighter blue #2F6FD6, Counter pink, Glass orange, Mess deep red, Appliance green, Prep purple, Floor charcoal, Stove brown, Table mustard, Sink deep teal).
