@@ -3,24 +3,24 @@
 This is the public website for **ZoneCloth.com**, a brand of AFB AllTerra LLC. The owner is Moamen (Product Owner). He updates the site by asking Claude Code in plain words, often from his phone.
 
 ## The product
-- A set of **10 color-coded Swedish dishcloths + 10 hanging cords**, in a kraft paper box. Kitchen only.
+- A set of **10 color-coded Swedish dishcloths, each with a sewn-on hanging loop** (no loose cords since 10 Dec 2026), in a kraft paper box. Kitchen only. Small clear stick-on hooks may be added later — don't mention hooks until Moamen confirms.
 - Selling on **Amazon US** (launch planned early 2027). Until the listing is live, the site says **"Coming soon to Amazon"**. When Moamen gives the Amazon link, replace those with a "Buy on Amazon" button.
 - Material: 80% viscose, 20% cotton. Made in China.
 - Guiding principle: **benefit people first**. Keep the site honest, simple and useful.
 
-## The 10 zones (name, color, use) — artwork v14.0
+## The 10 zones (name, color, use) — artwork v14.4
 | # | Zone | Color | Use |
 |---|------|-------|-----|
-| 01 | Dish | #2C4C63 | Plates, pots, cups and drinking glasses |
-| 02 | Counter | #3E5236 | Countertops and kitchen island |
-| 03 | Glass | #4A4642 | Kitchen windows, glass and stainless steel |
-| 04 | Mess | #9C4527 | Spills and sticky messes |
-| 05 | Appliance | #4B2E43 | Fridge, microwave and dishwasher fronts |
-| 06 | Prep | #7E4F12 | Cutting boards and raw meat, fish and eggs |
-| 07 | Floor | #403078 | Kitchen floor spills |
-| 08 | Stove | #8060A8 | Stovetop, oven and grease |
-| 09 | Table | #706850 | Dining table, chairs and high chair |
-| 10 | Sink | #1D6E68 | Kitchen sink, taps and drain |
+| 01 | Dish | #2F6FD6 | Plates, pots, cups and drinking glasses |
+| 02 | Counter | #A33574 | Countertops and kitchen island |
+| 03 | Glass | #C2501A | Kitchen windows, glass and stainless steel |
+| 04 | Mess | #8E0E25 | Spills and sticky messes |
+| 05 | Appliance | #2F5E10 | Fridge, microwave and dishwasher fronts |
+| 06 | Prep | #552288 | Cutting boards and raw meat, fish and eggs |
+| 07 | Floor | #2E3135 | Kitchen floor spills |
+| 08 | Stove | #5A321A | Stovetop, oven and grease |
+| 09 | Table | #86680A | Dining table, chairs and high chair |
+| 10 | Sink | #0A5C53 | Kitchen sink, taps and drain |
 
 Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink and Prep cloths stay away from your dishes and glasses."**
 
@@ -40,11 +40,11 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 ## Brand look
 - Fonts: Outfit (Google Fonts). Colors in `assets/css/style.css` `:root`: ink #2A2420, cream #FAF6EF, kraft #D8BC93, brand blue #2C4C63.
 - Logo: `assets/img/logo.svg` (dark) and `logo-white.svg`. Icon: `favicon.svg`. Approved 9 Dec 2026 ("A+"): the loop on the "o" sits on the LEFT, never the right.
-- Zone cards: `assets/img/zones/01-dish.svg` … `10-sink.svg` (from artwork v14.0, white border cropped).
+- Zone cards: `assets/img/zones/01-dish.svg` … `10-sink.svg` (from artwork v14.4, white border cropped: viewBox "5 5 160 180").
 - Mobile first: always check the page at phone width (390 px) with no sideways scroll.
 
 ## How the site is built
-- Asset links in `index.html` carry a version (`?v=2`). When you change an image, icon or the CSS, raise that number everywhere so visitors don't see a cached old copy.
+- Asset links in `index.html` carry a version (now `?v=3`). When you change an image, icon or the CSS, raise that number everywhere so visitors don't see a cached old copy.
 - Plain static site: `index.html` + `assets/css/style.css`. No build step, no framework, no tracking, no forms.
 - Hosted free on **GitHub Pages** from the `main` branch. A push to `main` updates the live site in about a minute.
 - Live at **https://zonecloth.com**. Domain registered at GoDaddy: four A records for @ (185.199.108–111.153) and www CNAME to engmoamen.github.io. The `CNAME` file in the repo root holds the domain — never delete it.

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.6 — 10 Dec 2026
+- No more loose cords: every cloth now has a sewn-on hanging loop. Updated the hero line, the care step ("hang it by its loop"), the In the box list and the box picture text.
+- Zone cards and the colour stripe now use artwork v14.4 colours (Dish brighter blue #2F6FD6, Counter pink, Glass orange, Mess deep red, Appliance green, Prep purple, Floor charcoal, Stove brown, Table mustard, Sink deep teal).
+- Asset links raised to `?v=3`.
+
 ## v0.1.5 — 9 Dec 2026
 - Added `?v=2` to every image, icon and stylesheet link in `index.html`, so browsers fetch the new logo instead of showing an old cached copy. When an image or the CSS changes, raise the number (v=3, v=4...).
 
