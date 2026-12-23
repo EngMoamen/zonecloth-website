@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.8 — 23 Dec 2026
+- Use & care now follows the approved 3-step care system: rinse after every use (a little dish soap, smooth flat, hang by its loop), wash on your zone's schedule (dishwasher top rack or machine on warm), and a tough-stain step (5-minute bleach soak with gloves and safety warnings). Added the "How often to wash" schedule by zone and the "Stiff when dry, soft the moment it touches water" line. Asset links raised to `?v=4`.
+
 ## v0.1.7 — 10 Dec 2026
 - Care text: washing machine on warm (not hot), after the Sample 2 wash test showed hot washing adds fuzz. Dishwasher wording unchanged.
 
