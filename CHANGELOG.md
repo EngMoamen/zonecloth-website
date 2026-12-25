@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.2.1 — 25 Dec 2026
+- Added the Google Search Console verification tag (`google-site-verification`) to `index.html`. Nothing visible changed. Don't remove it, or Google stops treating the site as verified.
+
 ## v0.2.0 — 25 Dec 2026
 - New blog at /blog/ with 5 articles, a free printable kitchen cloth chart (PDF), share pictures and Pinterest pin pictures.
 - Home page: "From the blog" section, and a Blog link in the header (phones too) and footer.
