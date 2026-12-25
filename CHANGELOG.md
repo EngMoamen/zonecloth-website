@@ -1,5 +1,6 @@
 # Changelog
 
+- v0.3.1 (Dec 25, 2026): Facebook link next to Instagram and Pinterest.
 - v0.3.0 (Dec 25, 2026): New article, "Our story". Small edits to two articles.
 - v0.2.2 (Dec 25, 2026): Shortened the notes in this repository. No change to the site.
 - v0.2.1 (Dec 25, 2026): Search verification tag.
