@@ -8,7 +8,7 @@ This is the public website for ZoneCloth.com.
 - Plain static site: `index.html`, the blog pages and `assets/css/style.css`. No build step, no framework, no tracking.
 - Hosted on GitHub Pages from `main`. A push to `main` updates the live site in about a minute.
 - Never delete the `CNAME` file or the verification tags in `index.html`.
-- Asset links carry a version (`?v=6`). When an image, an icon or the CSS changes, raise the number everywhere.
+- Asset links carry a version (`?v=7`). When an image, an icon or the CSS changes, raise the number everywhere.
 - A new article needs its page, a card on `blog/index.html`, an item in `feed.xml` with its pin picture, and a line in `sitemap.xml`.
 
 ## Working rules

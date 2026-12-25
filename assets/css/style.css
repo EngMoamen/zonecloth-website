@@ -129,6 +129,11 @@ p { margin: 0 0 1em; }
 .foot .social a { text-decoration: none; padding: 6px 4px; }
 .foot .social a:hover { text-decoration: underline; }
 .foot .social span { margin: 0 8px; opacity: .5; }
+@media (max-width: 480px) {
+  .foot .social { text-wrap: balance; }
+  .foot .social a { display: inline-block; padding: 6px 10px; }
+  .foot .social span { display: none; }
+}
 .foot .small { color: #fff; opacity: .6; }
 
 /* Blog */

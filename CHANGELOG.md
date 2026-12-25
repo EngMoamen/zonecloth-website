@@ -1,5 +1,6 @@
 # Changelog
 
+- v0.3.3 (Dec 25, 2026): TikTok link next to the other social links.
 - v0.3.2 (Dec 25, 2026): Shorter Facebook address.
 - v0.3.1 (Dec 25, 2026): Facebook link next to Instagram and Pinterest.
 - v0.3.0 (Dec 25, 2026): New article, "Our story". Small edits to two articles.
