@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.0 — 25 Dec 2026
+- New blog at /blog/ with 5 articles, a free printable kitchen cloth chart (PDF), share pictures and Pinterest pin pictures.
+- Home page: "From the blog" section, and a Blog link in the header (phones too) and footer.
+- Added `feed.xml`, `sitemap.xml` and `robots.txt` so Pinterest and search engines can find the articles. Asset links raised to `?v=6`.
+
 ## v0.1.9 — 25 Dec 2026
 - Zone cards updated to artwork v14.5 (bolder use line and "ZONE nn", no divider or tagline).
 - In the box: added the approved size line and the approved materials line.
