@@ -179,6 +179,11 @@ p { margin: 0 0 1em; }
 .chartbox h2 { font-size: 1.4rem; }
 .chartbox p { margin: 0; color: var(--ink-soft); }
 .chartbox .btn { flex: none; }
+.signup { background: var(--blue); color: #fff; border-radius: var(--radius); padding: 32px; margin: 40px 0 0; }
+.signup h2 { font-size: 1.6rem; }
+.signup__form { background: #fff; color: var(--ink); border-radius: 14px; padding: 16px 12px 6px; min-height: 96px; }
+.signup .small { color: #fff; margin: 12px 0 0; }
+.signup .small a { color: #fff; }
 .aboutzc { padding: 40px 0 0; }
 .aboutzc h2 { font-size: 1.3rem; }
 .more { padding: 40px 0 88px; }

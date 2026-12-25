@@ -1,5 +1,6 @@
 # Changelog
 
+- v0.4.0 (Dec 25, 2026): Email sign-up box on the blog and a privacy note. Asset links raised to `?v=7`.
 - v0.3.4 (Dec 25, 2026): YouTube link next to the other social links.
 - v0.3.3 (Dec 25, 2026): TikTok link next to the other social links.
 - v0.3.2 (Dec 25, 2026): Shorter Facebook address.
