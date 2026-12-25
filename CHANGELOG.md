@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.9 — 25 Dec 2026 (draft branch, waiting for Moamen's OK)
+- Zone cards updated to artwork v14.5 (bolder use line and "ZONE nn", no divider or tagline).
+- In the box: added the approved size line and the approved materials line.
+- Share picture (`og:image`, 1200×630) so shared links show the 10 cloths.
+- "colour" → "color" (US spelling). Asset links raised to `?v=5`. CLAUDE.md rules refreshed.
+
 ## v0.1.7 — 10 Dec 2026
 - Care text: washing machine on warm (not hot), after the Sample 2 wash test showed hot washing adds fuzz. Dishwasher wording unchanged.
 
