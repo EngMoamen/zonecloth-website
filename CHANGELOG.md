@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.9 — 25 Dec 2026
+- Zone cards updated to artwork v14.5 (bolder use line and "ZONE nn", no divider or tagline).
+- In the box: added the approved size line and the approved materials line.
+- Share picture (`og:image`, 1200×630) so shared links show the 10 cloths.
+- "colour" → "color" (US spelling). Asset links raised to `?v=5`. CLAUDE.md rules refreshed.
+
 ## v0.1.8 — 23 Dec 2026
 - Use & care now follows the approved 3-step care system: rinse after every use (a little dish soap, smooth flat, hang by its loop), wash on your zone's schedule (dishwasher top rack or machine on warm), and a tough-stain step (5-minute bleach soak with gloves and safety warnings). Added the "How often to wash" schedule by zone and the "Stiff when dry, soft the moment it touches water" line. Asset links raised to `?v=4`.
 

@@ -8,7 +8,7 @@ This is the public website for **ZoneCloth.com**, a brand of AFB AllTerra LLC. T
 - Material: 80% viscose, 20% cotton. Made in China.
 - Guiding principle: **benefit people first**. Keep the site honest, simple and useful.
 
-## The 10 zones (name, color, use) — artwork v14.4
+## The 10 zones (name, color, use) — artwork v14.5 (approved 22 Dec 2026; same colours as v14.4)
 | # | Zone | Color | Use |
 |---|------|-------|-----|
 | 01 | Dish | #2F6FD6 | Plates, pots, cups and drinking glasses |
@@ -27,7 +27,9 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 ## Wording rules (important)
 - Customer-facing text comes from the approved **"ZoneCloth - Band and Listing Copy"** Google Doc. Don't invent new product claims. If new wording is needed, show it to Moamen and wait for his OK.
 - **Never claim:** antibacterial, kills germs or bacteria, odor-free, eco-friendly, green, sustainable, compostable, biodegradable, plastic-free, FSC, "replaces X paper towel rolls", "hides stains", or that it was made in Sweden ("Swedish" is only the category name).
-- **Not yet proven (wait for Sample 2 test results):** "softens in seconds", absorbs X times its weight, size after washing, colors stay clear / bleach-safe, no streaks, clean white side. Don't add these until Moamen confirms the test passed.
+- **Approved and on the site:** size "about 6.5 x 7.3 in (16.5 x 18.6 cm) after the first wash" (17 Dec 2026); materials line "Reusable cloth made from 80% viscose and 20% cotton, printed with water-based inks. Rinse it, hang it, and use it again." (21 Dec); the care system (Rinse, Wash on your zone's schedule, Tough stain with the full bleach warnings, wash schedule by zone; 23 Dec). Never shorten the bleach warnings.
+- **Not yet proven / not approved:** "softens in seconds", absorbs X times its weight, weight in grams, wash counts, "very durable", "sanitizes", stain removal, no streaks, clean white side, hooks wording, any eco claim. Don't add these until Moamen approves.
+- **Keep off the site:** price and launch date (both can still change). Use US spelling ("color").
 - Never put private business details on the site: costs, prices paid, supplier names, Alibaba, order numbers, addresses of people.
 - No photos copied from suppliers or other brands. Use only ZoneCloth's own artwork and photos.
 
@@ -40,11 +42,12 @@ Safety rule (approved wording): **"Keep clean and dirty apart: the Floor, Sink a
 ## Brand look
 - Fonts: Outfit (Google Fonts). Colors in `assets/css/style.css` `:root`: ink #2A2420, cream #FAF6EF, kraft #D8BC93, brand blue #2C4C63.
 - Logo: `assets/img/logo.svg` (dark) and `logo-white.svg`. Icon: `favicon.svg`. Approved 9 Dec 2026 ("A+"): the loop on the "o" sits on the LEFT, never the right.
-- Zone cards: `assets/img/zones/01-dish.svg` … `10-sink.svg` (from artwork v14.4, white border cropped: viewBox "5 5 160 180").
+- Zone cards: `assets/img/zones/01-dish.svg` … `10-sink.svg` (from artwork v14.5, white border cropped: viewBox "5 5 160 180", c2pa metadata removed).
+- Share picture: `assets/img/share.png` (1200×630, logo + the 10 cards), linked by `og:image`. Rebuild it when the cards change.
 - Mobile first: always check the page at phone width (390 px) with no sideways scroll.
 
 ## How the site is built
-- Asset links in `index.html` carry a version (now `?v=3`). When you change an image, icon or the CSS, raise that number everywhere so visitors don't see a cached old copy.
+- Asset links in `index.html` carry a version (now `?v=5`). When you change an image, icon or the CSS, raise that number everywhere so visitors don't see a cached old copy.
 - Plain static site: `index.html` + `assets/css/style.css`. No build step, no framework, no tracking, no forms.
 - Hosted free on **GitHub Pages** from the `main` branch. A push to `main` updates the live site in about a minute.
 - Live at **https://zonecloth.com**. Domain registered at GoDaddy: four A records for @ (185.199.108–111.153) and www CNAME to engmoamen.github.io. The `CNAME` file in the repo root holds the domain — never delete it.
