@@ -1,5 +1,6 @@
 # Changelog
 
+- v0.3.4 (Dec 25, 2026): YouTube link next to the other social links.
 - v0.3.3 (Dec 25, 2026): TikTok link next to the other social links.
 - v0.3.2 (Dec 25, 2026): Shorter Facebook address.
 - v0.3.1 (Dec 25, 2026): Facebook link next to Instagram and Pinterest.
