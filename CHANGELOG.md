@@ -1,5 +1,6 @@
 # Changelog
 
+- v0.3.0 (Dec 25, 2026): New article, "Our story". Small edits to two articles.
 - v0.2.2 (Dec 25, 2026): Shortened the notes in this repository. No change to the site.
 - v0.2.1 (Dec 25, 2026): Search verification tag.
 - v0.2.0 (Dec 25, 2026): Blog, printable chart, feed and sitemap.
