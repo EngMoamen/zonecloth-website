@@ -50,6 +50,10 @@ p { margin: 0 0 1em; }
 .btn:hover { transform: translateY(-2px); }
 .btn--dark { background: var(--ink); color: #fff; }
 .soon { font-weight: 500; color: var(--ink-soft); }
+a.pill { text-decoration: none; }
+.hero__more { font-weight: 600; color: var(--ink); }
+.join { background: var(--paper); padding: 64px 0 0; }
+.join .signup { max-width: 720px; margin: 0 auto; scroll-margin-top: 96px; }
 
 /* Hero */
 .hero { padding: 64px 0 0; overflow: hidden; }
